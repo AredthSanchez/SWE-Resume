@@ -1,0 +1,211 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+%\input{glyphtounicode}  % Commented out as it may cause compilation issues
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Aredth Sanchez} \\ \vspace{1pt}
+    \small 915-224-7736 $|$ \href{mailto:aasanchez28@miners.utep.edu}{\underline{aasanchez28@miners.utep.edu}} $|$ 
+    \href{https://www.linkedin.com/in/aredthsanchez/}{\underline{linkedin.com/in/aredthsanchez}} $|$
+    \href{https://github.com/AredthSanchez}{\underline{github.com/AredthSanchez}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {The University of Texas at El Paso}{El Paso, TX}
+      {B.S. of Engineering in Computer Science, Concentration in Data Analytics, Minor in Mathematics}{Expected: 2028}
+      \vspace{-2pt}
+      \resumeItemListStart
+        \resumeItem{\textbf{Major GPA: 4.0/4.0} - \textbf{Honors \& Awards:} Dean's List; Fall 2024, Spring 2025, Fall 2025}
+        \resumeItem{\textbf{Relevant Coursework:} Elem. Data Structures \& Algorithms, Computational Thinking, Discrete Structures 2, Calculus 2}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Tech Exchange Fellow}{Jan 2026 - Present}
+      {CodePath}{Remote}
+      \resumeItemListStart
+        \resumeItem{Selected for competitive college-accredited CodePath program focused on software engineering practices}
+        \resumeItem{Building production-level projects while receiving mentorship from former FAANG engineers}
+        \resumeItem{Developing technical interview skills through industry focused coursework in data structures and system design}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer}{May 2025 - July 2025}
+      {El Paso Water}{El Paso, TX}
+      \resumeItemListStart
+        \resumeItem{Built Azure Virtual Agents with Azure AI services and structured knowledge bases, creating search schemas for natural language retrieval of documentation like rainfall measurement data and drainage design manuals}
+        \resumeItem{Automated workflows using Power Automate, SharePoint, and Python to maintain real-time knowledge base updates for virtual agents}
+        \resumeItem{Collaborated with Agile teams to implement backend automation, improving virtual agent accuracy and reducing manual work by 70\%}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer Fellow}{May 2025 - June 2025}
+      {Cornell Tech}{Remote}
+      \resumeItemListStart
+        \resumeItem{Selected from 3,000+ applicants for Break Through Tech Sprinternship\texttrademark\ program, gaining hands-on experience with real-world technical projects}
+        \resumeItem{Completed technical training modules in Data Structures, Machine Learning, JavaScript, Python, and Git through Cornell University's online training platform (Canvas)}
+        \resumeItem{Participated in mock technical \& behavioral interviews with industry mentors to strengthen interview skills}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+        {\textbf{Portfolio Website} $|$ \emph{React, Tailwind CSS, JavaScript, HTML, CSS}}{October 2025 - Present}
+        \resumeItemListStart
+        \resumeItem{Developed a responsive portfolio website to showcase projects, technical skills, personal interests, and accomplishments}
+        \resumeItem{Built interactive project cards and smooth navigation using React components}
+        \resumeItem{Applied Tailwind CSS to create a modern, mobile-friendly design with dynamic styling}
+        \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Automated Invoice and Payment System} $|$ \emph{Java, Spring Boot, React, MySQL}}{August 2025 - Present}
+          \resumeItemListStart
+            \resumeItem{Built a responsive web interface for invoice management with dynamic data validation}
+            \resumeItem{Integrated Twilio IVR for automated invoice generation and real-time payment collection}
+            \resumeItem{Designed backend logic to process invoice data, secure user information, and reduce manual billing}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Pokemon Clash Game} $|$ \emph{Java, Linux Bash Terminal, Git, Docker}}{April 2025 - May 2025}
+          \resumeItemListStart
+            \resumeItem{Engineered a text-based Pokémon game using object-oriented design, modeling Pokemon, Trainer, and Region classes to manage game logic and interactions}
+            \resumeItem{Developed robust gameplay features by implementing file parsing, input validation, array-based data structures, and Pokémon fight interactions to handle game state and player actions}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, JavaScript, C++, HTML/CSS} \\
+     \textbf{Frameworks}{: React, Flask, Spring Boot, Node.js} \\
+     \textbf{Developer Tools}{: Linux, Git, Docker, GitHub, VS Code, PyCharm, IntelliJ, Vim, Jupyter Notebook} \\
+     \textbf{Libraries}{: Pandas, NumPy, Matplotlib, Scikit-learn}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
